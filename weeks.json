@@ -1,5 +1,371 @@
 [
   {
+    "id": "2026-w50",
+    "year": 2026,
+    "week": 50,
+    "created": "2026-12-05",
+    "store": "Netto",
+    "offers_period": "5.–11. december",
+    "note": "Tilbudspriserne er fra Nettos avis 5.–11. december via etilbudsavis. Pakken med hakket kylling deles mellem ret 1 og 2. Der var ingen fisk på tilbud, som kunne bekræftes i denne uge.",
+    "dishes": [
+      {
+        "id": "pitakylling",
+        "name": "Pitabrød med kyllingeboller og grønt",
+        "time": "30 min",
+        "protein": "Kylling",
+        "desc": "Små krydrede kyllingeboller fra panden i lune pitabrød med salat, agurk, tomat og en laktosefri yoghurtdressing.",
+        "ingredients": [
+          {
+            "item": "Hakket dansk kyllingekød 7-10 % (ca. 1 kg)",
+            "amount": 0.5,
+            "unit": "pk.",
+            "cat": "Kød og fisk",
+            "offer": "39 kr. pr. pk."
+          },
+          {
+            "item": "Løg",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Hvidløg",
+            "amount": 1,
+            "unit": "fed",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Agurk",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Cherrytomater",
+            "amount": 1,
+            "unit": "bakke",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Icebergsalat",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Æg",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Mejeri (laktosefri)"
+          },
+          {
+            "item": "Laktosefri yoghurt naturel",
+            "amount": 1,
+            "unit": "bæger",
+            "cat": "Mejeri (laktosefri)"
+          },
+          {
+            "item": "Pitabrød",
+            "amount": 1,
+            "unit": "pk.",
+            "cat": "Kolonial"
+          },
+          {
+            "item": "Havregryn",
+            "amount": 30,
+            "unit": "g",
+            "cat": "Kolonial"
+          }
+        ],
+        "pantry": [
+          "Spidskommen",
+          "Paprika",
+          "Olie",
+          "Salt og peber"
+        ],
+        "steps": [
+          "Rør kyllingekød, revet løg, æg, havregryn, 1 tsk. spidskommen, 1 tsk. paprika, 1 tsk. salt og lidt peber sammen.",
+          "Form farsen til små boller og steg dem i olie på en pande i ca. 10 minutter, til de er gennemstegte.",
+          "Rør yoghurt med presset hvidløg, lidt revet agurk og salt til en dressing.",
+          "Skær resten af agurken, tomaterne og salaten i små stykker.",
+          "Lun pitabrødene i en brødrister eller ovn.",
+          "Fyld pitabrødene med salat, kyllingeboller, grønt og dressing."
+        ]
+      },
+      {
+        "id": "nudelsuppe",
+        "name": "Nudelsuppe med kyllingeboller og grøntsager",
+        "time": "30 min",
+        "protein": "Kylling",
+        "desc": "En varm og mild suppe med små kyllingeboller, gulerod, porre og ærter og ægnudler. Nem hverdagsmad i december.",
+        "ingredients": [
+          {
+            "item": "Hakket dansk kyllingekød 7-10 % (ca. 1 kg)",
+            "amount": 0.5,
+            "unit": "pk.",
+            "cat": "Kød og fisk",
+            "offer": "39 kr. pr. pk."
+          },
+          {
+            "item": "Gulerødder",
+            "amount": 3,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Porre",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Hvidløg",
+            "amount": 1,
+            "unit": "fed",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Æg",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Mejeri (laktosefri)"
+          },
+          {
+            "item": "Ægnudler",
+            "amount": 250,
+            "unit": "g",
+            "cat": "Kolonial"
+          },
+          {
+            "item": "Frosne ærter",
+            "amount": 1,
+            "unit": "pose",
+            "cat": "Kolonial"
+          },
+          {
+            "item": "Havregryn",
+            "amount": 30,
+            "unit": "g",
+            "cat": "Kolonial"
+          }
+        ],
+        "pantry": [
+          "Hønsebouillon",
+          "Sojasauce",
+          "Salt og peber"
+        ],
+        "steps": [
+          "Rør kyllingekød, æg, havregryn, 1 tsk. salt og lidt peber sammen, og lad farsen hvile.",
+          "Bring 1,5 liter vand i kog med 2 terninger hønsebouillon og et presset fed hvidløg.",
+          "Skær gulerødder i tynde skiver og porren i ringe, og kom dem i suppen.",
+          "Sæt små boller af farsen med en teske direkte i suppen, og lad dem simre ca. 8 minutter.",
+          "Tilsæt nudler og ½ pose ærter, og kog 3-4 minutter. Smag til med lidt soja og peber."
+        ]
+      },
+      {
+        "id": "paprikagryde",
+        "name": "Paprikagryde med hakket oksekød og ris",
+        "time": "35 min",
+        "protein": "Okse",
+        "desc": "En mild gryde med magert hakket oksekød, peberfrugt, løg og tomat smagt til med paprika. Laktosefri cremefraiche på toppen.",
+        "ingredients": [
+          {
+            "item": "Netto hakket oksekød 4-7 %",
+            "amount": 2,
+            "unit": "pk.",
+            "cat": "Kød og fisk",
+            "offer": "35 kr. pr. pk."
+          },
+          {
+            "item": "Løg",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Hvidløg",
+            "amount": 1,
+            "unit": "fed",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Peberfrugt",
+            "amount": 2,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Gulerødder",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Laktosefri cremefraiche",
+            "amount": 1,
+            "unit": "bæger",
+            "cat": "Mejeri (laktosefri)"
+          },
+          {
+            "item": "Hakkede tomater",
+            "amount": 1,
+            "unit": "dåse",
+            "cat": "Kolonial"
+          },
+          {
+            "item": "Tomatpuré (lille dåse)",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Kolonial"
+          },
+          {
+            "item": "Ris",
+            "amount": 300,
+            "unit": "g",
+            "cat": "Kolonial"
+          }
+        ],
+        "pantry": [
+          "Paprika",
+          "Olie",
+          "Oksebouillon",
+          "Salt og peber"
+        ],
+        "steps": [
+          "Sæt risene over efter anvisningen.",
+          "Brun kødet i lidt olie i en gryde. Tilsæt hakket løg, hvidløg og gulerod i tern, og steg 3 minutter.",
+          "Rør 2 spsk. paprika og 2 spsk. tomatpuré i.",
+          "Tilsæt peberfrugt i strimler, hakkede tomater, 2 dl vand og ½ terning bouillon.",
+          "Lad gryden simre 15 minutter, og smag til med salt og peber.",
+          "Server med ris og en klat cremefraiche."
+        ]
+      },
+      {
+        "id": "poelsermos",
+        "name": "Pølser med kartoffelmos og glaserede gulerødder",
+        "time": "30 min",
+        "protein": "Pølser",
+        "desc": "Stegte pølser med laktosefri kartoffelmos og søde, smørglaserede gulerødder. Ketchup og sennep til.",
+        "ingredients": [
+          {
+            "item": "Pølsemesteren pølser (400-500 g)",
+            "amount": 2,
+            "unit": "pk.",
+            "cat": "Kød og fisk",
+            "offer": "22 kr. pr. pk."
+          },
+          {
+            "item": "Kartofler",
+            "amount": 1,
+            "unit": "kg",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Gulerødder",
+            "amount": 5,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Laktosefri letmælk",
+            "amount": 2,
+            "unit": "dl",
+            "cat": "Mejeri (laktosefri)"
+          },
+          {
+            "item": "Ketchup",
+            "amount": 1,
+            "unit": "fl.",
+            "cat": "Kolonial"
+          }
+        ],
+        "pantry": [
+          "Plantemargarine",
+          "Sukker",
+          "Sennep",
+          "Salt og peber"
+        ],
+        "steps": [
+          "Skræl kartoflerne og kog dem møre, ca. 20 minutter.",
+          "Skær gulerødderne i stave og kog dem 5 minutter. Hæld vandet fra, og vend dem med 1 spsk. plantemargarine og 1 tsk. sukker på panden, til de er blanke.",
+          "Steg pølserne på en pande, til de er gyldne og gennemvarme.",
+          "Mos kartoflerne med varm mælk og en klat plantemargarine, og smag til med salt.",
+          "Server pølserne med mos, gulerødder, ketchup og sennep."
+        ]
+      },
+      {
+        "id": "dahl",
+        "name": "Rød linsedahl med naanbrød",
+        "time": "30 min",
+        "protein": "Vegetar",
+        "desc": "Mild og cremet linseret med kokosmælk, tomat og gulerod. Serveres med lunt naanbrød og agurk. Naturligt laktosefri.",
+        "ingredients": [
+          {
+            "item": "Løg",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Hvidløg",
+            "amount": 2,
+            "unit": "fed",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Gulerødder",
+            "amount": 2,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Agurk",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Røde linser",
+            "amount": 250,
+            "unit": "g",
+            "cat": "Kolonial"
+          },
+          {
+            "item": "Kokosmælk",
+            "amount": 1,
+            "unit": "dåse",
+            "cat": "Kolonial"
+          },
+          {
+            "item": "Hakkede tomater",
+            "amount": 1,
+            "unit": "dåse",
+            "cat": "Kolonial"
+          },
+          {
+            "item": "Naanbrød",
+            "amount": 1,
+            "unit": "pk.",
+            "cat": "Kolonial"
+          }
+        ],
+        "pantry": [
+          "Karry",
+          "Olie",
+          "Grøntsagsbouillon",
+          "Salt og peber"
+        ],
+        "steps": [
+          "Hak løg og hvidløg, og riv gulerødderne.",
+          "Svits løg, hvidløg og gulerod i olie i 3 minutter. Rør 2 spsk. karry i.",
+          "Skyl linserne og kom dem i gryden med hakkede tomater, kokosmælk, 4 dl vand og 1 terning bouillon.",
+          "Lad det simre under omrøring i 15-20 minutter, til linserne er møre. Smag til med salt.",
+          "Lun naanbrødene i ovnen, og server dahlen med naan og agurkestave."
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-w49",
     "year": 2026,
     "week": 49,
@@ -1402,335 +1768,6 @@
           "Hæld pasta og ærter fra, men gem 1 dl kogevand.",
           "Vend pastaen med bacon på panden, tag panden af varmen og rør æggeblandingen i med lidt kogevand, til det er cremet.",
           "Server straks med revet parmesan ved siden af."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-w45",
-    "year": 2026,
-    "week": 45,
-    "created": "2026-10-31",
-    "store": "Netto",
-    "offers_period": "31. oktober–6. november",
-    "note": "Tilbudspriserne er fra Nettos avis 31. oktober–6. november via etilbudsavis.",
-    "dishes": [
-      {
-        "id": "nuggets",
-        "name": "Hjemmelavede kyllingenuggets med kartoffelbåde",
-        "time": "40 min",
-        "protein": "Kylling",
-        "desc": "Sprøde nuggets af kyllingebryst i panko, bagt i ovnen sammen med kartoffelbåde. Gulerods- og agurkestave ved siden af.",
-        "ingredients": [
-          {
-            "item": "Dansk kyllingebrystfilet (900-1000 g)",
-            "amount": 1,
-            "unit": "pk.",
-            "cat": "Kød og fisk",
-            "offer": "69 kr."
-          },
-          {
-            "item": "Egelykke danske skrabeæg",
-            "amount": 2,
-            "unit": "stk.",
-            "cat": "Mejeri (laktosefri)",
-            "offer": "18 kr. for 10 stk."
-          },
-          {
-            "item": "Kartofler",
-            "amount": 1.5,
-            "unit": "kg",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Gulerødder",
-            "amount": 4,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Agurk",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Panko rasp",
-            "amount": 1,
-            "unit": "pose",
-            "cat": "Kolonial"
-          }
-        ],
-        "pantry": [
-          "Hvedemel",
-          "Olie",
-          "Salt og peber",
-          "Paprika",
-          "Ketchup"
-        ],
-        "steps": [
-          "Tænd ovnen på 220 grader. Skær kartoflerne i både, vend dem med olie og salt, og bag dem i 30-35 minutter.",
-          "Skær kyllingen i mundrette stykker.",
-          "Sæt tre skåle frem: mel med salt og paprika, sammenpisket æg og panko.",
-          "Vend kyllingestykkerne i mel, æg og panko, læg dem på en plade med bagepapir og dryp med lidt olie.",
-          "Bag nuggets i 15-18 minutter, til de er gyldne og gennemstegte. Server med kartoffelbåde, grøntsagsstave og ketchup."
-        ]
-      },
-      {
-        "id": "braendende",
-        "name": "Brændende kærlighed med rødbeder",
-        "time": "35 min",
-        "protein": "Svin",
-        "desc": "Klassisk kartoffelmos lavet på laktosefri mælk, toppet med sprødt stegt flæsk og bløde løg. Rødbeder til.",
-        "ingredients": [
-          {
-            "item": "Netto dansk flæsk i skiver (400 g)",
-            "amount": 2,
-            "unit": "pk.",
-            "cat": "Kød og fisk",
-            "offer": "25 kr. pr. pk."
-          },
-          {
-            "item": "Kartofler",
-            "amount": 1.5,
-            "unit": "kg",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Løg",
-            "amount": 3,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Arla Lactofree mælk (1 l)",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Mejeri (laktosefri)",
-            "offer": "12 kr."
-          },
-          {
-            "item": "Rødbeder",
-            "amount": 1,
-            "unit": "glas",
-            "cat": "Kolonial"
-          }
-        ],
-        "pantry": [
-          "Plantemargarine",
-          "Salt og peber",
-          "Muskatnød"
-        ],
-        "steps": [
-          "Skræl kartoflerne og kog dem møre i letsaltet vand, ca. 20 minutter.",
-          "Skær flæsket i stykker og steg det sprødt på en pande. Tag det op og lad det dryppe af.",
-          "Skær løgene i tynde både og steg dem bløde og gyldne i lidt af fedtet fra flæsket.",
-          "Hæld vandet fra kartoflerne og mos dem med ca. 3 dl varm mælk, en klat plantemargarine, salt, peber og lidt muskatnød.",
-          "Fordel mosen på tallerkener, top med flæsk og løg, og server med rødbeder."
-        ]
-      },
-      {
-        "id": "tunpasta",
-        "name": "Pasta med tun i tomatsauce",
-        "time": "20 min",
-        "protein": "Fisk",
-        "desc": "Hurtig hverdagspasta med tun, tomat og lidt citron. Agurk ved siden af.",
-        "ingredients": [
-          {
-            "item": "Glyngøre tun (dåse)",
-            "amount": 3,
-            "unit": "dåser",
-            "cat": "Kød og fisk",
-            "offer": "10 kr. pr. dåse"
-          },
-          {
-            "item": "Løg",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Hvidløg",
-            "amount": 2,
-            "unit": "fed",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Citron",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Agurk",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Hakkede tomater",
-            "amount": 2,
-            "unit": "dåser",
-            "cat": "Kolonial"
-          },
-          {
-            "item": "Fusilli",
-            "amount": 500,
-            "unit": "g",
-            "cat": "Kolonial"
-          }
-        ],
-        "pantry": [
-          "Olie",
-          "Salt og peber",
-          "Oregano"
-        ],
-        "steps": [
-          "Kog pastaen efter anvisningen på pakken.",
-          "Hak løg og hvidløg, og svits dem i lidt olie i 3 minutter.",
-          "Tilsæt hakkede tomater og 1 tsk. oregano, og lad saucen simre 10 minutter.",
-          "Hæld vandet fra tunen, og vend den forsigtigt i saucen sammen med lidt revet citronskal og en skvæt citronsaft. Smag til med salt og peber.",
-          "Vend saucen med pastaen og server med agurkestave."
-        ]
-      },
-      {
-        "id": "bollerikarry",
-        "name": "Boller i karry med ris",
-        "time": "40 min",
-        "protein": "Svin",
-        "desc": "Kogte kødboller af hakket grisekød i mild karrysauce med æble og løg. Serveres med ris.",
-        "ingredients": [
-          {
-            "item": "Hakket dansk grisekød 8-12 % (300 g)",
-            "amount": 3,
-            "unit": "pk.",
-            "cat": "Kød og fisk",
-            "offer": "10 kr. pr. pk."
-          },
-          {
-            "item": "Egelykke danske skrabeæg",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Mejeri (laktosefri)",
-            "offer": "18 kr. for 10 stk."
-          },
-          {
-            "item": "Løg",
-            "amount": 2,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Æble",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Laktosefri madlavningsfløde",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Mejeri (laktosefri)"
-          },
-          {
-            "item": "Ris",
-            "amount": 300,
-            "unit": "g",
-            "cat": "Kolonial"
-          }
-        ],
-        "pantry": [
-          "Karry",
-          "Hvedemel",
-          "Plantemargarine",
-          "Hønsebouillon",
-          "Salt og peber"
-        ],
-        "steps": [
-          "Riv det ene løg fint, og rør kødet med løg, æg, 2 spsk. mel, 1 tsk. salt og lidt peber.",
-          "Bring 1 l vand med 2 terninger bouillon i kog. Form små boller med en teske og kog dem i ca. 8 minutter. Tag dem op og gem 6 dl af kogevandet.",
-          "Sæt risene over efter anvisningen på posen.",
-          "Hak det andet løg og æblet. Svits dem i 3 spsk. plantemargarine med 2 spsk. karry, pisk 3 spsk. mel i, og tilsæt kogevandet lidt ad gangen under piskning.",
-          "Rør fløden i, lad sovsen simre 5 minutter, og kom bollerne tilbage. Smag til og server med ris."
-        ]
-      },
-      {
-        "id": "bonnewraps",
-        "name": "Vegetarwraps med bønner, majs og avocado",
-        "time": "25 min",
-        "protein": "Vegetar",
-        "desc": "Bløde tortillas med krydrede kidneybønner, majs, peberfrugt og avocado. Laktosefri cremefraiche på toppen.",
-        "ingredients": [
-          {
-            "item": "Peberfrugt",
-            "amount": 2,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Avocado",
-            "amount": 2,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Tomater",
-            "amount": 2,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Icebergsalat",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Citron",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Laktosefri cremefraiche",
-            "amount": 1,
-            "unit": "bæger",
-            "cat": "Mejeri (laktosefri)"
-          },
-          {
-            "item": "Tortillas (8 stk.)",
-            "amount": 1,
-            "unit": "pk.",
-            "cat": "Kolonial"
-          },
-          {
-            "item": "Kidneybønner",
-            "amount": 2,
-            "unit": "dåser",
-            "cat": "Kolonial"
-          },
-          {
-            "item": "Majs",
-            "amount": 1,
-            "unit": "dåse",
-            "cat": "Kolonial"
-          },
-          {
-            "item": "Tacokrydderi",
-            "amount": 1,
-            "unit": "brev",
-            "cat": "Kolonial"
-          }
-        ],
-        "pantry": [
-          "Olie"
-        ],
-        "steps": [
-          "Skyl bønnerne, og steg dem 5 minutter i lidt olie med tacokrydderi og en skvæt vand. Mos dem let med en gaffel.",
-          "Skær peberfrugt, tomater og salat i strimler eller tern, og hæld majsene i en skål.",
-          "Mos avocadoerne med citronsaft og et nip salt.",
-          "Varm tortillas på en tør pande.",
-          "Sæt det hele på bordet, så alle kan fylde deres egne wraps og toppe med cremefraiche."
         ]
       }
     ]
