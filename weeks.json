@@ -1,5 +1,366 @@
 [
   {
+    "id": "2026-w51",
+    "year": 2026,
+    "week": 51,
+    "created": "2026-12-12",
+    "store": "Netto",
+    "offers_period": "12.–18. december",
+    "note": "Tilbudspriserne er fra Nettos avis 12.–18. december via etilbudsavis.",
+    "dishes": [
+      {
+        "id": "citronkylling",
+        "name": "Citronkylling i fad med kartofler og gulerødder",
+        "time": "45 min",
+        "protein": "Kylling",
+        "desc": "Udbenede kyllingeoverlår bagt i ét fad med kartofler, gulerødder, citron og timian. Ét fad, lidt opvask.",
+        "ingredients": [
+          {
+            "item": "Udbenede kyllingeoverlår (400-600 g)",
+            "amount": 2,
+            "unit": "pk.",
+            "cat": "Kød og fisk",
+            "offer": "25 kr. pr. pk."
+          },
+          {
+            "item": "Kartofler",
+            "amount": 1,
+            "unit": "kg",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Gulerødder",
+            "amount": 4,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Løg",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Citron",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Hvidløg",
+            "amount": 2,
+            "unit": "fed",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Agurk",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          }
+        ],
+        "pantry": [
+          "Olie",
+          "Timian",
+          "Paprika",
+          "Salt og peber"
+        ],
+        "steps": [
+          "Tænd ovnen på 220 grader.",
+          "Skær kartofler i både, gulerødder i stave og løg i både, og vend dem med 2 spsk. olie, salt og peber i et stort ovnfast fad.",
+          "Vend kyllingen med revet citronskal, saften af ½ citron, presset hvidløg, 1 tsk. timian, 1 tsk. paprika, salt og lidt olie.",
+          "Læg kyllingen ovenpå grøntsagerne og bag fadet i 35 minutter, til kyllingen er gennemstegt og kartoflerne er møre.",
+          "Server med agurkestave og citronbåde."
+        ]
+      },
+      {
+        "id": "lasagne",
+        "name": "Lasagne med kødsovs og laktosefri hvid sovs",
+        "time": "50 min",
+        "protein": "Okse",
+        "desc": "Klassisk lasagne med kødsovs, gulerod og en hvid sovs lavet på laktosefri mælk. Kun lidt revet ost på toppen.",
+        "ingredients": [
+          {
+            "item": "Netto hakket oksekød 8-12 % (400 g)",
+            "amount": 2,
+            "unit": "pk.",
+            "cat": "Kød og fisk",
+            "offer": "30 kr. pr. pk."
+          },
+          {
+            "item": "Løg",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Hvidløg",
+            "amount": 2,
+            "unit": "fed",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Gulerødder",
+            "amount": 2,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Icebergsalat",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Laktosefri letmælk",
+            "amount": 6,
+            "unit": "dl",
+            "cat": "Mejeri (laktosefri)"
+          },
+          {
+            "item": "Parmesan, lille stykke (valgfri, næsten laktosefri)",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Mejeri (laktosefri)"
+          },
+          {
+            "item": "Hakkede tomater",
+            "amount": 2,
+            "unit": "dåser",
+            "cat": "Kolonial"
+          },
+          {
+            "item": "Tomatpuré (lille dåse)",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Kolonial"
+          },
+          {
+            "item": "Lasagneplader",
+            "amount": 1,
+            "unit": "pk.",
+            "cat": "Kolonial"
+          }
+        ],
+        "pantry": [
+          "Plantemargarine",
+          "Hvedemel",
+          "Oregano",
+          "Oksebouillon",
+          "Muskatnød",
+          "Olie",
+          "Salt og peber"
+        ],
+        "steps": [
+          "Tænd ovnen på 200 grader.",
+          "Brun kødet i lidt olie med hakket løg, hvidløg og revet gulerod. Rør 2 spsk. tomatpuré, hakkede tomater, 1 tsk. oregano og ½ terning bouillon i, og lad det simre 10 minutter.",
+          "Smelt 3 spsk. plantemargarine, rør 3 spsk. mel i og pisk mælken i lidt ad gangen. Kog sovsen tyk og smag til med salt og lidt muskatnød.",
+          "Læg kødsovs, lasagneplader og hvid sovs i lag i et ovnfast fad, og slut med hvid sovs.",
+          "Riv lidt parmesan over og bag lasagnen i 30 minutter.",
+          "Server med en grøn salat."
+        ]
+      },
+      {
+        "id": "fisketacos",
+        "name": "Fisketacos med sprød kål og limedressing",
+        "time": "25 min",
+        "protein": "Fisk",
+        "desc": "Panerede fiskestykker fra ovnen i bløde tortillas med strimlet spidskål, gulerod og en frisk dressing af laktosefri yoghurt.",
+        "ingredients": [
+          {
+            "item": "Navito panerede fisk (400 g)",
+            "amount": 2,
+            "unit": "pk.",
+            "cat": "Kød og fisk",
+            "offer": "15 kr. pr. pk."
+          },
+          {
+            "item": "Spidskål",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Gulerødder",
+            "amount": 2,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Lime",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Laktosefri yoghurt naturel",
+            "amount": 1,
+            "unit": "bæger",
+            "cat": "Mejeri (laktosefri)"
+          },
+          {
+            "item": "Tortillas (8 stk.)",
+            "amount": 1,
+            "unit": "pk.",
+            "cat": "Kolonial"
+          },
+          {
+            "item": "Majs",
+            "amount": 1,
+            "unit": "dåse",
+            "cat": "Kolonial"
+          }
+        ],
+        "pantry": [
+          "Salt og peber",
+          "Sukker"
+        ],
+        "steps": [
+          "Bag fisken i ovnen efter anvisningen på pakken.",
+          "Snit spidskålen fint og riv gulerødderne. Vend dem med saften af ½ lime, et nip salt og sukker.",
+          "Rør yoghurten med resten af limesaften og lidt salt til en dressing.",
+          "Varm tortillas på en tør pande.",
+          "Skær fisken i stykker og lad alle fylde deres tacos med kål, majs, fisk og dressing."
+        ]
+      },
+      {
+        "id": "koteletfad",
+        "name": "Koteletter i fad med peberfrugt, løg og ris",
+        "time": "45 min",
+        "protein": "Svin",
+        "desc": "Brunede koteletter bagt færdige i en mild tomat- og paprikasauce med peberfrugt og løg. Serveres med ris.",
+        "ingredients": [
+          {
+            "item": "Koteletter (1000 g)",
+            "amount": 1,
+            "unit": "pk.",
+            "cat": "Kød og fisk",
+            "offer": "45 kr."
+          },
+          {
+            "item": "Løg",
+            "amount": 2,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Peberfrugt",
+            "amount": 2,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Laktosefri madlavningsfløde",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Mejeri (laktosefri)"
+          },
+          {
+            "item": "Hakkede tomater",
+            "amount": 1,
+            "unit": "dåser",
+            "cat": "Kolonial"
+          },
+          {
+            "item": "Ris",
+            "amount": 300,
+            "unit": "g",
+            "cat": "Kolonial"
+          },
+          {
+            "item": "Frosne ærter",
+            "amount": 1,
+            "unit": "pose",
+            "cat": "Kolonial"
+          }
+        ],
+        "pantry": [
+          "Paprika",
+          "Olie",
+          "Hønsebouillon",
+          "Salt og peber"
+        ],
+        "steps": [
+          "Tænd ovnen på 200 grader, og sæt risene over efter anvisningen.",
+          "Krydr koteletterne med salt, peber og paprika, og brun dem kort på begge sider på en pande. Læg dem i et ovnfast fad.",
+          "Svits løg og peberfrugt i strimler på panden. Tilsæt hakkede tomater, fløde, 1 tsk. paprika og ½ terning bouillon, og kog op.",
+          "Hæld sovsen over koteletterne og bag fadet 20-25 minutter, til kødet er gennemstegt.",
+          "Kog ærterne 2-3 minutter, og server med ris og sovs."
+        ]
+      },
+      {
+        "id": "grisnudler",
+        "name": "Nudler med hakket grisekød, broccoli og sød soja",
+        "time": "25 min",
+        "protein": "Svin",
+        "desc": "Hurtig wok med krydret hakket grisekød, broccoli og gulerod i en mild, sødlig sojasauce, vendt med nudler.",
+        "ingredients": [
+          {
+            "item": "Hakket dansk grisekød 8-12 % (300-400 g)",
+            "amount": 2,
+            "unit": "pk.",
+            "cat": "Kød og fisk",
+            "offer": "10 kr. pr. pk."
+          },
+          {
+            "item": "Broccoli",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Gulerødder",
+            "amount": 2,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Hvidløg",
+            "amount": 2,
+            "unit": "fed",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Forårsløg",
+            "amount": 1,
+            "unit": "bundt",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Ægnudler",
+            "amount": 250,
+            "unit": "g",
+            "cat": "Kolonial"
+          },
+          {
+            "item": "Sojasauce",
+            "amount": 1,
+            "unit": "fl.",
+            "cat": "Kolonial"
+          },
+          {
+            "item": "Honning",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Kolonial"
+          }
+        ],
+        "pantry": [
+          "Olie",
+          "Majsstivelse",
+          "Salt og peber"
+        ],
+        "steps": [
+          "Kog nudlerne efter anvisningen og hæld vandet fra.",
+          "Rør 4 spsk. soja, 1 spsk. honning, 1 tsk. majsstivelse og 1 dl vand sammen.",
+          "Brun kødet i lidt olie ved høj varme med presset hvidløg.",
+          "Tilsæt broccoli i små buketter og gulerod i tynde skiver, og steg 4 minutter.",
+          "Hæld saucen over, lad den tykne, og vend nudlerne i. Drys forårsløg over."
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-w50",
     "year": 2026,
     "week": 50,
@@ -1426,348 +1787,6 @@
           "Lav 8 små fordybninger i saucen og slå et æg ud i hver.",
           "Læg låg på og lad æggene sætte sig ved lav varme i 6-8 minutter.",
           "Server direkte fra panden med lunt brød."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-w46",
-    "year": 2026,
-    "week": 46,
-    "created": "2026-11-07",
-    "store": "Netto",
-    "offers_period": "7.–13. november",
-    "note": "Tilbudspriserne er fra Nettos avis 7.–13. november via etilbudsavis.",
-    "dishes": [
-      {
-        "id": "honningkylling",
-        "name": "Honning-soja kyllingeoverlår med ris og broccoli",
-        "time": "40 min",
-        "protein": "Kylling",
-        "desc": "Kyllingeoverlår i ovnen med en sødlig glasur af honning og soja. Ris og dampet broccoli ved siden af.",
-        "ingredients": [
-          {
-            "item": "Dansk kyllingeoverlår (300-400 g)",
-            "amount": 3,
-            "unit": "pk.",
-            "cat": "Kød og fisk",
-            "offer": "10 kr. pr. pk."
-          },
-          {
-            "item": "Hvidløg",
-            "amount": 2,
-            "unit": "fed",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Broccoli",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Gulerødder",
-            "amount": 2,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Ris",
-            "amount": 300,
-            "unit": "g",
-            "cat": "Kolonial"
-          },
-          {
-            "item": "Sojasauce",
-            "amount": 1,
-            "unit": "fl.",
-            "cat": "Kolonial"
-          },
-          {
-            "item": "Honning",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Kolonial"
-          }
-        ],
-        "pantry": [
-          "Olie",
-          "Salt og peber"
-        ],
-        "steps": [
-          "Tænd ovnen på 200 grader.",
-          "Rør 4 spsk. soja, 3 spsk. honning, presset hvidløg og 1 spsk. olie sammen.",
-          "Læg kyllingen i et ovnfast fad, hæld glasuren over og vend godt.",
-          "Bag kyllingen 30-35 minutter, til den er gennemstegt. Hæld glasur over halvvejs.",
-          "Kog ris efter anvisningen, og damp broccoli og gulerodsstave i 5 minutter.",
-          "Server kyllingen med ris, grønt og glasuren fra fadet."
-        ]
-      },
-      {
-        "id": "hakkeboef",
-        "name": "Hakkebøffer med bløde løg, kartofler og sovs",
-        "time": "35 min",
-        "protein": "Okse",
-        "desc": "Klassiske hakkebøffer af magert oksekød med bløde løg, kogte kartofler og brun sovs. Sovsen jævnes med laktosefri fløde.",
-        "ingredients": [
-          {
-            "item": "Netto hakket oksekød 4-7 % (350 g)",
-            "amount": 2,
-            "unit": "pk.",
-            "cat": "Kød og fisk",
-            "offer": "39 kr. pr. pk."
-          },
-          {
-            "item": "Løg",
-            "amount": 3,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Kartofler",
-            "amount": 1,
-            "unit": "kg",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Agurk",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Laktosefri madlavningsfløde",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Mejeri (laktosefri)"
-          },
-          {
-            "item": "Sovsekulør",
-            "amount": 1,
-            "unit": "fl.",
-            "cat": "Kolonial"
-          }
-        ],
-        "pantry": [
-          "Salt og peber",
-          "Plantemargarine",
-          "Hvedemel",
-          "Oksebouillon"
-        ],
-        "steps": [
-          "Skræl kartoflerne og kog dem i letsaltet vand, ca. 20 minutter.",
-          "Skær løgene i tynde både og steg dem bløde og gyldne i plantemargarine, ca. 10 minutter. Tag dem af panden.",
-          "Form kødet til 6 bøffer, krydr med salt og peber og steg dem 3-4 minutter på hver side.",
-          "Tag bøfferne af. Drys 1 spsk. mel på panden, pisk 3 dl vand og ½ terning bouillon i, og kog op.",
-          "Tilsæt en skvæt fløde og lidt sovsekulør, og læg bøffer og løg tilbage i sovsen et par minutter.",
-          "Server med kartofler og agurkeskiver."
-        ]
-      },
-      {
-        "id": "koedboller",
-        "name": "Kødboller i tomatsauce med spaghetti",
-        "time": "35 min",
-        "protein": "Svin og kalv",
-        "desc": "Små kødboller af grise- og kalvekød, der simrer færdige i en tomatsauce. Børnevenligt og nemt.",
-        "ingredients": [
-          {
-            "item": "Hakket grise- og kalvekød 8-12 % (400 g)",
-            "amount": 2,
-            "unit": "pk.",
-            "cat": "Kød og fisk",
-            "offer": "20 kr. pr. pk."
-          },
-          {
-            "item": "Løg",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Hvidløg",
-            "amount": 2,
-            "unit": "fed",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Agurk",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Æg",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Mejeri (laktosefri)",
-            "offer": "30 kr. for 10 stk. (ØGO)"
-          },
-          {
-            "item": "Hakkede tomater",
-            "amount": 2,
-            "unit": "dåser",
-            "cat": "Kolonial"
-          },
-          {
-            "item": "Spaghetti",
-            "amount": 500,
-            "unit": "g",
-            "cat": "Kolonial"
-          },
-          {
-            "item": "Havregryn",
-            "amount": 50,
-            "unit": "g",
-            "cat": "Kolonial"
-          }
-        ],
-        "pantry": [
-          "Oregano",
-          "Olie",
-          "Salt og peber",
-          "Sukker"
-        ],
-        "steps": [
-          "Rør kød, æg, havregryn, 1 tsk. salt og lidt peber sammen, og rul farsen til små boller.",
-          "Brun kødbollerne i lidt olie i en stor gryde, og tag dem op.",
-          "Svits hakket løg og hvidløg i gryden, og tilsæt hakkede tomater, 1 tsk. oregano og en knivspids sukker.",
-          "Læg kødbollerne i saucen og lad dem simre under låg i 15 minutter.",
-          "Kog spaghetti efter anvisningen.",
-          "Server med agurkestave ved siden af."
-        ]
-      },
-      {
-        "id": "poelsegryde",
-        "name": "Pølsegryde med peberfrugt og ris",
-        "time": "30 min",
-        "protein": "Pølser",
-        "desc": "Skiver af pølser i en mild tomat- og paprikasauce med peberfrugt og gulerod. Serveres med ris.",
-        "ingredients": [
-          {
-            "item": "Steff Houlberg pølser (300-400 g)",
-            "amount": 2,
-            "unit": "pk.",
-            "cat": "Kød og fisk",
-            "offer": "20 kr. pr. pk."
-          },
-          {
-            "item": "Løg",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Peberfrugt",
-            "amount": 2,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Gulerødder",
-            "amount": 2,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Laktosefri madlavningsfløde",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Mejeri (laktosefri)"
-          },
-          {
-            "item": "Hakkede tomater",
-            "amount": 1,
-            "unit": "dåser",
-            "cat": "Kolonial"
-          },
-          {
-            "item": "Tomatpuré (lille dåse)",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Kolonial"
-          },
-          {
-            "item": "Ris",
-            "amount": 300,
-            "unit": "g",
-            "cat": "Kolonial"
-          }
-        ],
-        "pantry": [
-          "Paprika",
-          "Olie",
-          "Salt og peber"
-        ],
-        "steps": [
-          "Sæt risene over efter anvisningen.",
-          "Skær pølserne i skiver, hak løget og skær peberfrugt og gulerødder i tern.",
-          "Brun pølserne i lidt olie, tilsæt løg og grønt og steg 3 minutter.",
-          "Rør 2 spsk. tomatpuré og 2 tsk. paprika i, og tilsæt hakkede tomater og ½ fløde.",
-          "Lad gryden simre 10 minutter. Smag til med salt og peber, og server med ris."
-        ]
-      },
-      {
-        "id": "carbonara",
-        "name": "Pasta carbonara med bacon og ærter",
-        "time": "20 min",
-        "protein": "Svin",
-        "desc": "Hurtig carbonara med sprød bacon og ærter. Laktosefri fløde og kun lidt parmesan, som kan drysses på til dem der vil.",
-        "ingredients": [
-          {
-            "item": "Bacon i skiver (500 g)",
-            "amount": 1,
-            "unit": "pk.",
-            "cat": "Kød og fisk",
-            "offer": "24,95 kr."
-          },
-          {
-            "item": "Løg",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Æg",
-            "amount": 3,
-            "unit": "stk.",
-            "cat": "Mejeri (laktosefri)",
-            "offer": "30 kr. for 10 stk. (ØGO)"
-          },
-          {
-            "item": "Laktosefri madlavningsfløde",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Mejeri (laktosefri)"
-          },
-          {
-            "item": "Parmesan, lille stykke (valgfri, næsten laktosefri)",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Mejeri (laktosefri)"
-          },
-          {
-            "item": "Frosne ærter",
-            "amount": 1,
-            "unit": "pose",
-            "cat": "Kolonial"
-          },
-          {
-            "item": "Spaghetti",
-            "amount": 500,
-            "unit": "g",
-            "cat": "Kolonial"
-          }
-        ],
-        "pantry": [
-          "Salt og peber"
-        ],
-        "steps": [
-          "Kog spaghetti efter anvisningen. Kom ærterne i gryden de sidste 2 minutter.",
-          "Skær bacon i strimler og steg den sprød på en stor pande med det hakkede løg.",
-          "Pisk æg og ½ fløde sammen med lidt peber.",
-          "Hæld pasta og ærter fra, men gem 1 dl kogevand.",
-          "Vend pastaen med bacon på panden, tag panden af varmen og rør æggeblandingen i med lidt kogevand, til det er cremet.",
-          "Server straks med revet parmesan ved siden af."
         ]
       }
     ]
