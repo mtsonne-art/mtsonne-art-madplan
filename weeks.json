@@ -1,5 +1,324 @@
 [
   {
+    "id": "2026-w52",
+    "year": 2026,
+    "week": 52,
+    "created": "2026-12-19",
+    "store": "Netto",
+    "offers_period": "19.–23. december",
+    "note": "Tilbudspriserne er fra Nettos avis 19.–23. december via etilbudsavis. Nettos tilbud i juleugen gælder kun til og med 23. december. Pakken med medister/hakket grisekød er samme tilbud: køb én medister og to hakket grisekød.",
+    "dishes": [
+      {
+        "id": "medister",
+        "name": "Stegt medister med kartofler og rødkål",
+        "time": "40 min",
+        "protein": "Svin",
+        "desc": "Stegt medisterpølse med kogte kartofler, brun sovs og rødkål. Lidt jul på en hverdag.",
+        "ingredients": [
+          {
+            "item": "Dansk medister (300-400 g)",
+            "amount": 2,
+            "unit": "pk.",
+            "cat": "Kød og fisk",
+            "offer": "10 kr. pr. pk."
+          },
+          {
+            "item": "Danske kartofler",
+            "amount": 1,
+            "unit": "kg",
+            "cat": "Frugt og grønt",
+            "offer": "6 kr. for 2 kg"
+          },
+          {
+            "item": "Rødkål",
+            "amount": 1,
+            "unit": "glas",
+            "cat": "Kolonial"
+          },
+          {
+            "item": "Sovsekulør",
+            "amount": 1,
+            "unit": "fl.",
+            "cat": "Kolonial"
+          }
+        ],
+        "pantry": [
+          "Plantemargarine",
+          "Hvedemel",
+          "Oksebouillon",
+          "Salt og peber"
+        ],
+        "steps": [
+          "Skræl kartoflerne og kog dem i letsaltet vand, ca. 20 minutter.",
+          "Prik medisteren med en gaffel, og steg den ved middel varme i lidt plantemargarine i 20-25 minutter. Vend den undervejs.",
+          "Tag medisteren af panden. Drys 1 spsk. mel i fedtstoffet, og pisk 3 dl vand og ½ terning bouillon i.",
+          "Kog sovsen op, og farv den med lidt sovsekulør. Smag til med salt og peber.",
+          "Lun rødkålen i en gryde, og server det hele sammen."
+        ]
+      },
+      {
+        "id": "burgere52",
+        "name": "Hjemmelavede bøfburgere med kartoffelbåde",
+        "time": "40 min",
+        "protein": "Okse",
+        "desc": "Saftige burgere af magert hakket oksekød i boller med salat, tomat og agurk. Ovnbagte kartoffelbåde ved siden af.",
+        "ingredients": [
+          {
+            "item": "Netto hakket oksekød 4-7 % (350 g)",
+            "amount": 2,
+            "unit": "pk.",
+            "cat": "Kød og fisk",
+            "offer": "39 kr. pr. pk."
+          },
+          {
+            "item": "Danske kartofler",
+            "amount": 1,
+            "unit": "kg",
+            "cat": "Frugt og grønt",
+            "offer": "6 kr. for 2 kg"
+          },
+          {
+            "item": "Icebergsalat",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Tomater",
+            "amount": 2,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Agurk",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Løg",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Burgerboller",
+            "amount": 1,
+            "unit": "pk.",
+            "cat": "Kolonial"
+          },
+          {
+            "item": "Ketchup",
+            "amount": 1,
+            "unit": "fl.",
+            "cat": "Kolonial"
+          }
+        ],
+        "pantry": [
+          "Olie",
+          "Paprika",
+          "Salt og peber"
+        ],
+        "steps": [
+          "Tænd ovnen på 220 grader. Skær kartoflerne i både og vend dem med olie, paprika og salt på en bageplade.",
+          "Bag kartoffelbådene i 30-35 minutter, til de er gyldne.",
+          "Form kødet til 4 flade bøffer, og krydr dem med salt og peber.",
+          "Steg bøfferne 3-4 minutter på hver side, til de er gennemstegte.",
+          "Lun bollerne i ovnen de sidste minutter.",
+          "Byg burgerne med salat, tomat, agurk, løg og ketchup, og server med kartoffelbådene."
+        ]
+      },
+      {
+        "id": "fiskmos",
+        "name": "Paneret fisk med kartoffelmos, ærter og citron",
+        "time": "30 min",
+        "protein": "Fisk",
+        "desc": "Sprød paneret fisk fra ovnen med cremet laktosefri kartoffelmos, grønne ærter og citronbåde.",
+        "ingredients": [
+          {
+            "item": "Navito panerede fisk (400 g)",
+            "amount": 2,
+            "unit": "pk.",
+            "cat": "Kød og fisk",
+            "offer": "15 kr. pr. pk."
+          },
+          {
+            "item": "Danske kartofler",
+            "amount": 1,
+            "unit": "kg",
+            "cat": "Frugt og grønt",
+            "offer": "6 kr. for 2 kg"
+          },
+          {
+            "item": "Citron",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Laktosefri letmælk",
+            "amount": 2,
+            "unit": "dl",
+            "cat": "Mejeri (laktosefri)"
+          },
+          {
+            "item": "Frosne ærter",
+            "amount": 0.5,
+            "unit": "pose",
+            "cat": "Kolonial"
+          },
+          {
+            "item": "Remoulade",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Kolonial"
+          }
+        ],
+        "pantry": [
+          "Plantemargarine",
+          "Salt og peber"
+        ],
+        "steps": [
+          "Skræl kartoflerne og kog dem møre, ca. 20 minutter.",
+          "Bag fisken i ovnen efter anvisningen på pakken.",
+          "Kog ærterne 2-3 minutter.",
+          "Mos kartoflerne med varm laktosefri mælk og en klat plantemargarine, og smag til med salt.",
+          "Server fisken med mos, ærter, remoulade og citronbåde."
+        ]
+      },
+      {
+        "id": "aeggekage52",
+        "name": "Æggekage med kartofler, tomat og purløg",
+        "time": "25 min",
+        "protein": "Vegetar",
+        "desc": "Luftig æggekage på panden med stegte kartoffelskiver, cherrytomater og purløg. Serveres med groft brød.",
+        "ingredients": [
+          {
+            "item": "Æg",
+            "amount": 8,
+            "unit": "stk.",
+            "cat": "Mejeri (laktosefri)",
+            "offer": "20 kr. for 8 stk."
+          },
+          {
+            "item": "Danske kartofler",
+            "amount": 0.5,
+            "unit": "kg",
+            "cat": "Frugt og grønt",
+            "offer": "6 kr. for 2 kg"
+          },
+          {
+            "item": "Cherrytomater",
+            "amount": 1,
+            "unit": "bakke",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Purløg",
+            "amount": 1,
+            "unit": "bundt",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Laktosefri letmælk",
+            "amount": 1,
+            "unit": "dl",
+            "cat": "Mejeri (laktosefri)"
+          },
+          {
+            "item": "Groft brød eller flutes",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Kolonial"
+          }
+        ],
+        "pantry": [
+          "Olie",
+          "Hvedemel",
+          "Salt og peber"
+        ],
+        "steps": [
+          "Kog kartoflerne i skiver eller brug kogte kartofler, og steg skiverne gyldne i olie på en stor pande.",
+          "Pisk æg, mælk, 1 spsk. mel, salt og peber sammen.",
+          "Hæld æggemassen over kartoflerne, og lad den stivne under låg ved lav varme i 10-12 minutter.",
+          "Læg halverede cherrytomater på de sidste minutter.",
+          "Drys hakket purløg over, og server med groft brød."
+        ]
+      },
+      {
+        "id": "grispasta",
+        "name": "Pasta med hakket grisekød i tomatsauce med gulerod og ærter",
+        "time": "25 min",
+        "protein": "Svin",
+        "desc": "Hurtig pastaret med hakket grisekød, revet gulerod og ærter i en mild tomatsauce. Børnevenligt og billigt.",
+        "ingredients": [
+          {
+            "item": "Hakket dansk grisekød 8-12 % (300-400 g)",
+            "amount": 2,
+            "unit": "pk.",
+            "cat": "Kød og fisk",
+            "offer": "10 kr. pr. pk."
+          },
+          {
+            "item": "Løg",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Hvidløg",
+            "amount": 2,
+            "unit": "fed",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Gulerødder",
+            "amount": 2,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Agurk",
+            "amount": 1,
+            "unit": "stk.",
+            "cat": "Frugt og grønt"
+          },
+          {
+            "item": "Hakkede tomater",
+            "amount": 2,
+            "unit": "dåser",
+            "cat": "Kolonial"
+          },
+          {
+            "item": "Pastaskruer",
+            "amount": 500,
+            "unit": "g",
+            "cat": "Kolonial"
+          },
+          {
+            "item": "Frosne ærter",
+            "amount": 0.5,
+            "unit": "pose",
+            "cat": "Kolonial"
+          }
+        ],
+        "pantry": [
+          "Oregano",
+          "Olie",
+          "Oksebouillon",
+          "Salt og peber"
+        ],
+        "steps": [
+          "Kog pastaen efter anvisningen.",
+          "Brun kødet i lidt olie med hakket løg, hvidløg og revet gulerod.",
+          "Tilsæt hakkede tomater, 1 tsk. oregano og ½ terning bouillon, og lad saucen simre 10 minutter.",
+          "Rør ærterne i de sidste 3 minutter, og smag til med salt og peber.",
+          "Vend pastaen med saucen, og server med agurkestave."
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-w51",
     "year": 2026,
     "week": 51,
@@ -1429,364 +1748,6 @@
           "Kog imens pastaen efter anvisningen.",
           "Blend suppen glat, rør ½ fløde i og smag til med salt og peber.",
           "Kom pasta og halve æg i suppen, og server med lunt brød."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-w47",
-    "year": 2026,
-    "week": 47,
-    "created": "2026-11-14",
-    "store": "Netto",
-    "offers_period": "14.–20. november",
-    "note": "Tilbudspriserne er fra Nettos avis 14.–20. november via etilbudsavis.",
-    "dishes": [
-      {
-        "id": "soedsur",
-        "name": "Kylling i sød-sur sauce med ris",
-        "time": "30 min",
-        "protein": "Kylling",
-        "desc": "Kyllingestykker med peberfrugt, gulerod og ananas i en mild sød-sur sauce. Serveres med ris.",
-        "ingredients": [
-          {
-            "item": "Dansk kyllingefilet (900-1000 g)",
-            "amount": 1,
-            "unit": "pk.",
-            "cat": "Kød og fisk",
-            "offer": "69 kr."
-          },
-          {
-            "item": "Løg",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Peberfrugt",
-            "amount": 2,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Gulerødder",
-            "amount": 2,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Ananas i tern",
-            "amount": 1,
-            "unit": "dåse",
-            "cat": "Kolonial"
-          },
-          {
-            "item": "Ketchup",
-            "amount": 1,
-            "unit": "fl.",
-            "cat": "Kolonial"
-          },
-          {
-            "item": "Sojasauce",
-            "amount": 1,
-            "unit": "fl.",
-            "cat": "Kolonial"
-          },
-          {
-            "item": "Ris",
-            "amount": 300,
-            "unit": "g",
-            "cat": "Kolonial"
-          }
-        ],
-        "pantry": [
-          "Olie",
-          "Eddike",
-          "Sukker",
-          "Majsstivelse",
-          "Salt og peber"
-        ],
-        "steps": [
-          "Sæt risene over efter anvisningen.",
-          "Skær kyllingen i mundrette stykker og grøntsagerne i både og stave.",
-          "Rør saucen: saften fra ananasdåsen, 4 spsk. ketchup, 2 spsk. soja, 2 spsk. eddike, 2 spsk. sukker og 1 spsk. majsstivelse.",
-          "Steg kyllingen gylden i lidt olie, og tag den op.",
-          "Steg løg, peberfrugt og gulerod 3-4 minutter. Kom kylling, ananas og sauce i, og lad det koge op, til saucen tykner og kyllingen er gennemstegt.",
-          "Server med ris."
-        ]
-      },
-      {
-        "id": "stegtris",
-        "name": "Stegt ris med hakket grisekød og grøntsager",
-        "time": "25 min",
-        "protein": "Svin",
-        "desc": "Asiatisk inspireret stegt ris med krydret hakket grisekød, æg, ærter og gulerod. Et godt sted at bruge rester af ris.",
-        "ingredients": [
-          {
-            "item": "Hakket dansk grisekød 8-12 % (300 g)",
-            "amount": 2,
-            "unit": "pk.",
-            "cat": "Kød og fisk",
-            "offer": "10 kr. pr. pk."
-          },
-          {
-            "item": "Løg",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Hvidløg",
-            "amount": 2,
-            "unit": "fed",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Gulerødder",
-            "amount": 2,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Forårsløg",
-            "amount": 1,
-            "unit": "bundt",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Agurk",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Æg",
-            "amount": 3,
-            "unit": "stk.",
-            "cat": "Mejeri (laktosefri)",
-            "offer": "20 kr. for 8 stk. (Dava frilandsæg)"
-          },
-          {
-            "item": "Frosne ærter",
-            "amount": 0.5,
-            "unit": "pose",
-            "cat": "Kolonial"
-          },
-          {
-            "item": "Ris",
-            "amount": 300,
-            "unit": "g",
-            "cat": "Kolonial"
-          }
-        ],
-        "pantry": [
-          "Sojasauce",
-          "Olie",
-          "Salt og peber"
-        ],
-        "steps": [
-          "Kog risene efter anvisningen, gerne tidligt på dagen, og lad dem køle af.",
-          "Brun kødet i lidt olie på en stor pande eller wok. Tilsæt hakket løg, hvidløg og revet gulerod, og steg 3 minutter.",
-          "Skub kødet til siden, slå æggene ud på panden og rør dem til røræg.",
-          "Kom ris og ærter på panden, og steg ved høj varme i 5 minutter under omrøring.",
-          "Smag til med 3-4 spsk. soja og peber, og drys forårsløg over.",
-          "Server med agurkestave."
-        ]
-      },
-      {
-        "id": "hyrdetaerte",
-        "name": "Hyrdetærte med kødsovs og kartoffelmos",
-        "time": "45 min",
-        "protein": "Okse",
-        "desc": "Kødsovs med gulerod og ærter i bunden af et fad, dækket med laktosefri kartoffelmos og bagt gylden i ovnen.",
-        "ingredients": [
-          {
-            "item": "Hakket oksekød 8-12 % (400 g)",
-            "amount": 2,
-            "unit": "pk.",
-            "cat": "Kød og fisk",
-            "offer": "35 kr. pr. pk."
-          },
-          {
-            "item": "Løg",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Gulerødder",
-            "amount": 2,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Kartofler",
-            "amount": 1,
-            "unit": "kg",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Laktosefri letmælk",
-            "amount": 2,
-            "unit": "dl",
-            "cat": "Mejeri (laktosefri)"
-          },
-          {
-            "item": "Hakkede tomater",
-            "amount": 1,
-            "unit": "dåser",
-            "cat": "Kolonial"
-          },
-          {
-            "item": "Tomatpuré (lille dåse)",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Kolonial"
-          },
-          {
-            "item": "Frosne ærter",
-            "amount": 0.5,
-            "unit": "pose",
-            "cat": "Kolonial"
-          }
-        ],
-        "pantry": [
-          "Plantemargarine",
-          "Oksebouillon",
-          "Timian",
-          "Salt og peber",
-          "Olie"
-        ],
-        "steps": [
-          "Skræl kartoflerne og kog dem møre, ca. 20 minutter. Tænd ovnen på 200 grader.",
-          "Brun kødet i lidt olie, og tilsæt hakket løg og revet gulerod.",
-          "Rør 2 spsk. tomatpuré, hakkede tomater, ½ terning bouillon og 1 tsk. timian i, og lad det simre 10 minutter. Rør ½ pose ærter i.",
-          "Mos kartoflerne med varm laktosefri mælk og en klat plantemargarine. Smag til med salt.",
-          "Hæld kødsovsen i et ovnfast fad og fordel mosen ovenpå.",
-          "Bag tærten 15 minutter, til toppen er gylden."
-        ]
-      },
-      {
-        "id": "fiskeburger",
-        "name": "Fiskeburgere med råkost og remoulade",
-        "time": "25 min",
-        "protein": "Fisk",
-        "desc": "Sprøde panerede fiskefileter i burgerboller med salat, agurk og remoulade. Gulerodsråkost ved siden af.",
-        "ingredients": [
-          {
-            "item": "Panerede fiskefileter (400 g)",
-            "amount": 2,
-            "unit": "pk.",
-            "cat": "Kød og fisk",
-            "offer": "15 kr. pr. pk."
-          },
-          {
-            "item": "Gulerødder",
-            "amount": 4,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Agurk",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Icebergsalat",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Citron",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Burgerboller",
-            "amount": 1,
-            "unit": "pk.",
-            "cat": "Kolonial"
-          },
-          {
-            "item": "Remoulade",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Kolonial"
-          }
-        ],
-        "pantry": [
-          "Salt og peber"
-        ],
-        "steps": [
-          "Bag fiskefileterne i ovnen efter anvisningen på pakken.",
-          "Riv gulerødderne groft og vend dem med citronsaft og et nip salt.",
-          "Skær agurk i skiver og salat i strimler.",
-          "Lun burgerbollerne de sidste 3 minutter i ovnen.",
-          "Byg burgerne med salat, fisk, agurk og remoulade, og server med råkosten."
-        ]
-      },
-      {
-        "id": "shakshuka",
-        "name": "Shakshuka med brød",
-        "time": "30 min",
-        "protein": "Vegetar",
-        "desc": "Æg pocheret i en mild tomatsauce med peberfrugt og løg. Serveres med godt brød til at dyppe i.",
-        "ingredients": [
-          {
-            "item": "Løg",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Hvidløg",
-            "amount": 2,
-            "unit": "fed",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Peberfrugt",
-            "amount": 2,
-            "unit": "stk.",
-            "cat": "Frugt og grønt"
-          },
-          {
-            "item": "Æg",
-            "amount": 8,
-            "unit": "stk.",
-            "cat": "Mejeri (laktosefri)",
-            "offer": "20 kr. for 8 stk. (Dava frilandsæg)"
-          },
-          {
-            "item": "Hakkede tomater",
-            "amount": 2,
-            "unit": "dåser",
-            "cat": "Kolonial"
-          },
-          {
-            "item": "Groft brød eller flutes",
-            "amount": 1,
-            "unit": "stk.",
-            "cat": "Kolonial"
-          }
-        ],
-        "pantry": [
-          "Olie",
-          "Paprika",
-          "Spidskommen",
-          "Sukker",
-          "Salt og peber"
-        ],
-        "steps": [
-          "Hak løg og hvidløg, og skær peberfrugterne i strimler.",
-          "Svits løg, hvidløg og peberfrugt i olie på en stor pande i 5 minutter.",
-          "Rør 1 tsk. paprika, ½ tsk. spidskommen, hakkede tomater og en knivspids sukker i, og lad saucen simre 10 minutter. Smag til med salt.",
-          "Lav 8 små fordybninger i saucen og slå et æg ud i hver.",
-          "Læg låg på og lad æggene sætte sig ved lav varme i 6-8 minutter.",
-          "Server direkte fra panden med lunt brød."
         ]
       }
     ]
